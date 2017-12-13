@@ -5,6 +5,8 @@ Every work must have corresponding **open** issue with full description. There'r
 Every work needs to go into upstream master require a pull request to be submitted from developer's personal fork and ask a review. Everyone in the team have a responsibility to look at the pull request from others, so we can understand what we're doing each other. Same exception with _**Issue**_...
 #### Pull Request Reviewer
 Generally speaking, if it's runtime issue, then you would want to specify @atlasmap/runtime as a reviewer, so all runtime team members can receive notification. If it's UI issue, then @atlasmap/ui. You can also specify individuals if needed. Or just talked to in additional comment.
+#### WIP (work in progress) Pull Request
+Sometimes we want to open a pull request before finish, mainly to get feedback from others. If you put "WIP" as a prefix of pull request title, then bot won't merge your pull request even if someone approve it. Then you can remove "WIP" from title once you finish.
 
 ### Commit message
 I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in future. 
