@@ -1,5 +1,8 @@
-### Issues
+### Issue
 Every work must have corresponding **open** issue with full description. There're exceptions, I won't file issues when I need to fix CircleCI build, filing those try&error as an issue is just a noise :-P
+
+### Pull Request
+Every work needs to go into upstream master require a pull request to be submitted from developer's personal fork and ask a review. Everyone in the team have a responsibility to look at the pull request from others, so we can understand what we're doing each other. Same exception with _**Issue**_...
 
 ### Commit message
 I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in future. 
