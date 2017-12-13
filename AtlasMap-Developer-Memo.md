@@ -1,7 +1,8 @@
-# Memo for developers
+### Issues
+Every work must have corresponding **open** issue with full description. There're exceptions, I won't file issues when I need to fix CircleCI build, filing those try&error as an issue is just a noise :-P
 
 ### Commit message
-I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in the future. 
+I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in future. 
 ```
 ${type}: ${message}
 
@@ -26,5 +27,6 @@ Relates to: #126
 ```
 
 ### Commit granularity
-Do not split commits if it's addressing same bug. Every single commit should contain a changeset which makes sense by itself with corresponding commit message. Separating unit tests is OK IMO, especially when it's a big change.
-But on the other hand, including multiple bug fixes into single commit also reduces readability. If you need to do that (like when those bugs are affecting each other), please file GitHub issues for each of bugs, and describe well in the commit message that the commit contains multiple fixes and addressing multiple issues.
+Do not split commits if it's addressing same bug. Every single commit should contain a complete changeset which makes sense by itself with corresponding commit message. Separating unit tests from fix is OK IMO, especially when it's a big change.
+
+But on the other hand, including multiple bug fixes into single commit also reduces readability. If you need to do that (like when those bugs are affecting each other), please file GitHub issues with full description for each of bugs, and describe summary in the commit message that the commit contains multiple fixes and addressing multiple issues.
