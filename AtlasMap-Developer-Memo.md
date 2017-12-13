@@ -1,3 +1,5 @@
+Here is a very basic policies around GitHub operations, not covering all scenario. The main goal to do like this is to maximize traceability between GitHub, GitHub issues and git log. If you wonder what is better, please think about traceability for future debuggers.
+
 ### Issue
 Every work must have corresponding **open** issue with full description. There're exceptions, I won't file issues when I need to fix CircleCI build, filing those try&error as an issue is just a noise :-P
 
