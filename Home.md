@@ -1,0 +1,30 @@
+# Memo for developers
+
+### Commit message
+I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in the future. 
+```
+${type}: ${message}
+
+Fixes: ${#issue-number}
+Relates to: ${#issue-number}
+```
+where
+* type: One of **_chore_**, _**fix**_, _**feat**_(feature)
+* message: A short description for the commit. If issue title is appropriate, you can just put issue title here. If you feel the title doesn't describe your changeset enough, then that's the sign you need to put some more here.
+* issue-number: Literary GitHub issue number. You can add it with `Fixes:` header **only when you addressed the issue completely**, since this **automatically close** the issue. If that pull request is not the last one for the corresponding issue, I would use `Relates to:` header instead. It's still important to put a link to the issue so we can trace it from GitHub. Please don't forget to add `#` as a prefix.
+
+#### Example
+```
+fix: atlasmap-maven-plugin: Can't inspect COMPLEX fields
+
+Fixes: #172
+```
+```
+fix: Moved release profiles into root pom and added release targets to build.sh
+
+Relates to: #126
+```
+
+### Commit granularity
+Do not split commits if it's addressing same bug. Every single commit should contain a changeset which makes sense by itself with corresponding commit message. Separating unit tests is OK IMO, especially when it's a big change.
+But on the other hand, including multiple bug fixes into single commit also reduces readability. If you need to do that (like when those bugs are affecting each other), please file GitHub issues for each of bugs, and describe well in the commit message that the commit contains multiple fixes and addressing multiple issues.
