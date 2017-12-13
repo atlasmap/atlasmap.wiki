@@ -34,6 +34,6 @@ Relates to: #126
 ```
 
 ### Commit granularity
-Do not split commits if it's addressing same bug. Every single commit should contain a complete changeset which makes sense by itself with corresponding commit message. Separating unit tests from fix is OK IMO, especially when it's a big change.
+Do not split commits if it's addressing same bug. Every single commit should contain a complete changeset which makes sense by itself with corresponding commit message. However It doesn't mean each changeset should correspond individual issue one-by-one. For example, when you are implementing feature-a, which consists of component-a, component-b. It's OK to add separate commits for each component-a and component-b, if it's big and easier to read if separated. Separating unit tests from fix is OK IMO, especially when it's a big change.
 
 But on the other hand, including multiple bug fixes into single commit also reduces readability. If you need to do that (like when those bugs are affecting each other), please file GitHub issues with full description for each of bugs, and describe summary in the commit message that the commit contains multiple fixes and addressing multiple issues.
