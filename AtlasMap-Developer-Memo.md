@@ -1,7 +1,7 @@
 Here is a very basic policies around GitHub operations, not covering all scenario. The main goal to do like this is to maximize traceability between GitHub, GitHub issues and git log. If you wonder what is better, please think about traceability for future debuggers.
 
 #### Side note: let's use git functionality as much as we can
-Some of the operations described here was not so easy, or even impossible before git was born. Especially [Commit Granularity](#Commit-Granularity) operations. Today it's super easy to do it by using `git rebase` and then you can sort, edit, squash the commits.
+Some of the operations described here was not so easy, or even impossible before git was born. Especially [Commit Granularity](#Commit%20Granularity) operations. Today it's super easy to do it by using `git rebase` and then you can sort, edit, squash the commits.
 
 ### Issue
 Every work must have corresponding **open** issue with full description. There're exceptions, I won't file issues when I need to fix CircleCI build, filing those try&error as an issue is just a noise :-P
