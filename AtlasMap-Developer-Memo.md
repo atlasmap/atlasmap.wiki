@@ -21,7 +21,7 @@ Relates to: ${#issue-number}
 where
 * ${type}: One of **_chore_**, _**fix**_, _**feat**_(feature)
 * ${message}: A short description for the commit. If issue title is appropriate, you can just put issue title here. If you feel the title doesn't describe your changeset enough, then that's the sign you need to put some more here.
-* ${issue-number}: Literary GitHub issue number. You can add it with `Fixes:` header **only when you addressed the issue completely**, since this **automatically close** the issue. If that pull request is not the last one for the corresponding issue, I would use `Relates to:` header instead. It's still important to put a link to the issue so we can trace it from GitHub. Please don't forget to add `#` as a prefix.
+* ${#issue-number}: Literary GitHub issue number. You can add it with `Fixes:` header **only when you addressed the issue completely**, since this **automatically close** the issue. If that pull request is not the last one for the corresponding issue, I would use `Relates to:` header instead. It's still important to put a link to the issue so we can trace it from GitHub. Please don't forget to add `#` as a prefix.
 
 #### Example
 ```
