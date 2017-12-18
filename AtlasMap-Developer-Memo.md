@@ -25,7 +25,7 @@ Every work needs to go into upstream master require a pull request to be submitt
 Generally speaking, if it's runtime issue, then you would want to specify @atlasmap/runtime as a reviewer, so all runtime team members can receive notification. If it's UI issue, then @atlasmap/ui. You can also specify individuals if needed. Or just talk to in additional comment.
 
 #### Rebase against latest upstream master
-**!!! Never merge if there's conflict !!! It ruins !!!** It's pull request issuer's responsibility to keep your branch up to date until it's merged.
+**!!! Never merge if there's conflict !!! It ruins !!!** It's pull request issuer's responsibility to keep your branch up to date until it's reviewed and merged.
 
 #### WIP (work in progress) Pull Request
 _powered by: [Syndesis PuRe Bot](https://github.com/syndesisio/pure-bot)_
