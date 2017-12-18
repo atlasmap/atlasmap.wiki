@@ -33,7 +33,7 @@ _powered by: [Syndesis PuRe Bot](https://github.com/syndesisio/pure-bot)_
 Sometimes we want to open a pull request before finish, mainly to get feedback from others. If you put "WIP" as a prefix of pull request title, then bot won't merge your pull request even if someone approve it. Then you can remove "WIP" from title once you finish.
 
 ### Commit message
-I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in future. 
+I'd recommend to use following format, just like Syndesis. Inappropriate commit logs are techdebt, which causes troubles on a person who debug the code in future. And please also note that the short log only shows first line. The first line in the commit log is most important.
 ```
 ${type}: ${message}
 
