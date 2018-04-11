@@ -20,5 +20,6 @@
   * [#68](https://github.com/atlasmap/atlasmap/issues/68) - Make it OSGi ready, test running on karaf
   * Maintain desktop app (electron distribution)
   * Integrate with Eclipse? Could electron distribution be integrated with Eclipse project?
-  * Improve http://www.atlasmap.io/ website
+  * Improve www.atlasmap.io website
     * Just launched with a plain text "Coming Soon..."
+  * Contribute camel-atlasmap to upstream?
